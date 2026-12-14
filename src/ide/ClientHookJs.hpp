@@ -75,7 +75,7 @@ inline const char* HookScript() {
   const BRIDGE_DIR = path.join(ROOT, "desktop-summary-bridge");
   const LOG = path.join(BRIDGE_DIR, "client-hook.log");
   // 主界面由本机语言服务器经回环 HTTPS 提供；主机必须精确等于 127.0.0.1
-  const PAGE_RE = /^https:\/\/127\.0\.0\.1:\d{2,5}\//;
+  const PAGE_RE = /^https?:\/\/127\.0\.0\.1:\d{2,5}\//;
   const LANGS = ["zh-cn", "ru"];
   const MAX_SCRIPT = 1024 * 1024;
   const STOP_I18N = "(function(){try{var e=globalThis.__AGP_I18N_ENGINE__;if(e)e.stopActive(true)}catch(x){}})();";
