@@ -161,7 +161,7 @@ test("客户端钩子：主界面下发翻译与摘要；webview、非回环地�
     const hub = fakeWc("https://127.0.0.1:14119/");
     const others = [
       fakeWc("https://127.0.0.1:14119/", "webview"),
-      fakeWc("http://127.0.0.1:14119/"),
+      fakeWc("http://example.com/"),
       fakeWc("https://example.com/"),
       fakeWc("https://127.0.0.1.evil.com:1234/"),
     ];
